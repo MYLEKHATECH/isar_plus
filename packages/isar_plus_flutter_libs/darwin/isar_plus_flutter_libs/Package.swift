@@ -26,7 +26,7 @@ let package = Package(
             // same source as v1.3.9-kechankrisna.2's Dart-side fixes via
             // `tool/build_darwin.sh`, with exported-symbol verification
             // passing (104 isar_plus_* symbols per slice).
-            url: "https://github.com/kechankrisna/isar_plus/releases/download/v1.3.9-kechankrisna.3/isar_plus_core.xcframework.zip",
+            url: "https://github.com/MYLEKHATECH/isar_plus/releases/download/v1.3.9-kechankrisna.3/isar_plus_core.xcframework.zip",
             checksum: "c91cd817479b29dd230ba574e829a5432a3688eb1f69cd49a634e7127ba514dc"
         ),
         // Exposes the few Core entry points the plugin itself calls to Swift.
